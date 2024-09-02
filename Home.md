@@ -8,7 +8,7 @@ Welcome to the Construct3_WebSocketsServer_ToSerial wiki!
 [link a google](www.google.com)
 
 Here is a simple flow chart:
-%% Ver asistente grafico de Mermaid en https://www.mermaidchart.com/play
+Ver asistente grafico de Mermaid en https://www.mermaidchart.com/play
 
 ```mermaid
 graph TD;
