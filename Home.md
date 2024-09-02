@@ -9,7 +9,6 @@ Welcome to the Construct3_WebSocketsServer_ToSerial wiki!
 
 Here is a simple flow chart:
 
-Here is a simple flow chart:
 
 ```mermaid
 graph TD;
