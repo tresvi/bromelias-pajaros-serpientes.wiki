@@ -1,7 +1,21 @@
 Welcome to the Construct3_WebSocketsServer_ToSerial wiki!
 
-# Titulo principal
+# Serpientes, pájaros y bromelias (título tentativo)
+
+Este proyecto se trata de una instalación interactiva que mezcla bioarte con videojuegos experimentales. El proyecto incorpora plantas, una pantalla, una PC, un programa hecho en Construct 3 y una interfaz electrónica hecha en Arduino. La interfaz de Arduino conectará el videojuego con la o las plantas mediante el uso de sensores. A partir de la hipótesis de Gaia (de James Lovelock y Lynn Margulis) y los conceptos de holobionte, superorganismo, hiperorganismo y futuro ancestral, el proyecto indagará en el sensado ambiental y la descripción visual de criaturas y plantas interconectadas. Las criaturas serán entendidas como sucesiones de prolongaciones de otros organismos, que serán generados en tiempo real en la pantalla del videojuego y cuyo entorno será modificado a partir del muestreo de las condiciones ambientales en las que se encuentren las plantas. Me interesa experimentar con estilos visuales con poca definición (pixel art de 8 bit  y fauvismo), lo lúdico y el procesamiento de señales electrónicas generadas a partir del sensado de índices de humidificación y luz de los sustratos en los que se enraizan las plantas nativas. El objetivo será generar una experiencia lúdica en la que las plantas puedan jugar (por si solas y con  los seres humanos) sin necesidad de interferir en sus signos vitales. Asimismo, retomaré el concepto de futuro ancestral (de Ailton Krenak) y el perspectivismo amerindio (de Eduardo Viveiros de Castro) para generar una obra en tanto espacio que permita vernos adentro de la naturaleza y que fomente “la paciencia del mirar las cosas (...) estar adentro de la tierra, adentro de la naturaleza” y “entendiendo que ecología no es adaptar la naturaleza a tu gusto [sino] ubicarte dentro del gusto de la naturaleza” (Krenak, 2021).
+
+## Descripción técnica
+
+A nivel técnico, se utilizará para la programación del juego el programa “Construct 3”, que es un entorno de desarrollo de videojuegos que funciona a través de componentes visuales. Si bien “Construct 3” es utilizado profesionalmente, este programa es relativamente sencillo de usar para programar el videojuego propuesto (teniendo en cuenta el tiempo disponible). El sensado  de condiciones de luz y humedad se efectuará a través de módulos con LDR e higrómetros para Arduino. Estos sensores irán conectados a una interfaz especialmente diseñada cuyo control es procesado mediante un Arduino Pro Micro. Esta interfaz (ya elaborada, con la colaboración de un ingeniero) es un desarrollo propio que permite transformar la impedancia de las cosas en señales de control que funcionan como periféricos tipo “human interface devices” (HDI o dispositivo de interfaz humana). Los sensores podrán estar conectados a la tierra y cerca de las plantas nativas, para captar las condiciones en las que las mismas se encuentran (tanto en espacios interiores como exteriores). Estas señales serán procesadas por la interfaz con Arduino Pro Micro, que a su vez estará conectada con la PC o notebook en la que se ejecuta programa de videojuegos en sí. Este procesamiento de señales será utilizado como input para generar cambios en el escenario de juego  y afectará la interacción de los usuarios con la obra. De esta manera, la obra se conformará en un hábitat bio-artificial en el que las plantas y las condiciones atmosféricas “juegan solas”, pero también será un espacio de juego en el que las personas podremos jugar mediante el control del avatar serpiente.Propongo el sensado de los índices de humedad y luz porque su variación es susceptible de ser procesada para generar señales que pueden transformarse en modificaciones en un algoritmo de juego, mediante el uso de una placa Arduino. Y aunque las variaciones de luz y humedad sean discretas, en mayor o menor medida, nos pueden ayudar a ejercer actitudes contemplativas y compasivas con respecto al entendimiento de los ciclos vitales de los otros organismos, cuyas interacciones se traducirán en cambios muy leves de color y luz en el escenario de juego.  
+Es importante recalcar que el uso de estos sensores y tecnologías generan pulsos eléctricos muy discretos que no se consideran intrusivos para el bienestar de las plantas. 
+
+### Conexión entre software y hardware
 
 
-## Basic diagram
+![Construct_Arduino_Connection-100](https://github.com/user-attachments/assets/2f53a2b5-5500-4a69-a9e0-a34b1305bcfc)
 
+## Vista en perspectiva de avances de diseño de instalación y componentes
+
+
+
+<img width="1796" alt="InstallationWithEquipment@2x" src="https://github.com/user-attachments/assets/c6df7481-ad10-4177-8d1d-744f104b683c">
