@@ -10,6 +10,7 @@ Este proyecto recuperará la hipótesis de Gaia de Lynn Margulis y James Loveloc
 
 ## Biodiversidad de la mata Atlántica
 
+
 ![Moodboard_16-9_Screenshot_00](https://github.com/user-attachments/assets/44f1fe15-680a-44c1-aa0c-7f1e41ccbecf)
 
 
@@ -21,7 +22,9 @@ Es importante recalcar que el uso de estos sensores y tecnologías generan pulso
 ### Conexión entre software y hardware
 
 
+
 ![Construct_Arduino_Connection-100](https://github.com/user-attachments/assets/2f53a2b5-5500-4a69-a9e0-a34b1305bcfc)
+
 
 ## Vista en perspectiva de avances de diseño de instalación y componentes
 
