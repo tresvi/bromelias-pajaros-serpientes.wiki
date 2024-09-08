@@ -8,10 +8,16 @@ Este proyecto se trata de una instalación interactiva que mezcla bioarte con vi
 
 Este proyecto recuperará la hipótesis de Gaia de Lynn Margulis y James Lovelock a partir de la cual se considera que todos los seres vivos tienen un efecto regulador y modificador sobre la vida y el contexto que les rodea. Siguiendo el enfoque de Margulis y Lovelock, el proyecto a desarrollar presentará un videojuego cuyo escenario reunirá el macrobioma del  bosque atlántico (o “Mata Atlântica”, del que es parte Rio de Janeiro) y el Delta e islas del río Paraná, del que soy oriunda en Buenos Aires. Este gesto de comunión visual de biomas tiene como objetivo resaltar los parentescos interespecies que unen ambos territorios. En el videojuego se mostrarán plantas exuberantes, restos tecnológicos y vestigios de culturas antiguas, propios de los biomas representados que serán modificados en tiempo real a partir de los registros de sensores humedad y luz en plantas. El proyecto tendrá como intención relevar colaborativamente junto a otros investigadores a las numerosas especies nativas y en peligro de extinción pertenecientes al Bosque Atlántico. El Bosque Atlántico ha sufrido un drástico declive en su extensión debido a la deforestación, la expansión de la agricultura y la urbanización descontrolada. Estos ecosistemas ocupaban una extensión territorial de 1,315,000 kilómetros cuadrados a lo largo de la costa este de Brasil, pero su área original ha sido reducida a fragmentos dispersos. Actualmente, quedan menos de 100,000 kilómetros cuadrados de Bosque Atlántico intacto, lo que representa una pérdida considerable de su extensión original. El proyecto se hará eco de esta problemática y buscará traer al presente su flora y fauna nativa mediante representaciones coloridas y minimalistas. La flora y fauna constituirán el escenario y componentes del juego que conforme a las interacciones lúdicas, pasarán a formar parte de un superorganismo gigante: la serpiente Bothrops insularis (o serpiente cabeza de lanza dorada). Este ofidio es una especie de serpiente endémica de la Ilha de Queimada Grande (conocida como La isla de las Cobras, en Río de Janeiro), uno de los lugares más peligrosos para el ser humano. Esta serpiente será el avatar de juego, que mediante el control de las personas, deambulará a través del espacio de juego. En el videojuego (con una jugabilidad similar a los de tipo “snake” o “worm” https://snake.io/ ) cada vez que la serpiente toque un personaje humano o no-humano, este pasará a formar parte de su cuerpo, hasta que la serpiente sea tan grande como el escenario en sí. La idea es generar, a través del juego, un espacio nuevo que informe sobre la biodiversidad de las áreas relevadas y reafirme la vitalidad de sus especies, en un gesto resarcitorio que reivindica las relaciones tróficas y caníbales en la que estamos inmersos. Este abordaje podría recordarnos que el excepcionalismo humano es una construcción cultural que puede ser desarmada muy fácilmente si nos despojamos de los escudos que nos proveen los dispositivos culturales.
 
-## Biodiversidad de la mata Atlántica
+## Biodiversidad de la Mata Atlántica
 
 
 ![Moodboard_16-9_Screenshot_00](https://github.com/user-attachments/assets/44f1fe15-680a-44c1-aa0c-7f1e41ccbecf)
+
+## Inspiración Artística
+
+
+![image](https://github.com/user-attachments/assets/7d6d258a-6ab8-45a1-93b4-1a61cbb4e883)
+
 
 
 ## Descripción técnica
@@ -31,3 +37,21 @@ Es importante recalcar que el uso de estos sensores y tecnologías generan pulso
 
 
 <img width="1796" alt="InstallationWithEquipment@2x" src="https://github.com/user-attachments/assets/c6df7481-ad10-4177-8d1d-744f104b683c">
+
+## Avances de programación
+
+### 1° prototipo de programación [link](https://www.youtube.com/watch?v=wq6V5JzH_-E) 
+
+
+![PrimeraPrueba_A_00](https://github.com/user-attachments/assets/e97de274-167d-49a2-99d6-90fa01f3ae10)
+
+
+
+### 2° prototipo de programación [Link](https://www.youtube.com/watch?v=LPcZ3I-_x6w&t=1s)
+
+![LauraPalavecino_Untitled](https://github.com/user-attachments/assets/1b6c0bfb-9b85-49a5-984e-feda51a73f87)
+
+## Arte conceptual de la app
+
+![ConceptArt_A_Landscape_V01](https://github.com/user-attachments/assets/f967a91b-3117-4bf2-95bc-d31d6493f915)
+
