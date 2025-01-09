@@ -59,7 +59,6 @@ Esta versión es un avance ya mas desarrollado, construido en base a lo investig
 ### 2° Versión del art game
 
 ![image](https://github.com/user-attachments/assets/d0c00b27-e951-464e-bbc7-cdc80555c67b)
-
 Avances con cambios en la jugabilidad y el estilo visual y animaciones del avatar de juego
 
 ## Arte conceptual de la app
