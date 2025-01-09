@@ -40,16 +40,20 @@ Es importante recalcar que el uso de estos sensores y tecnologías generan pulso
 
 ## Avances de programación
 
-### 1° prototipo de programación [link](https://www.youtube.com/watch?v=wq6V5JzH_-E) 
+### 1° prototipo de programación del art game[link](https://www.youtube.com/watch?v=wq6V5JzH_-E) 
 
 
 ![PrimeraPrueba_A_00](https://github.com/user-attachments/assets/e97de274-167d-49a2-99d6-90fa01f3ae10)
 
 
 
-### 2° prototipo de programación [Link](https://www.youtube.com/watch?v=LPcZ3I-_x6w&t=1s)
+### 2° prototipo de programación del art game [Link](https://www.youtube.com/watch?v=LPcZ3I-_x6w&t=1s)
 
 ![LauraPalavecino_Untitled](https://github.com/user-attachments/assets/1b6c0bfb-9b85-49a5-984e-feda51a73f87)
+
+### 1° Versión del art game
+
+![Snake_A_02](https://github.com/user-attachments/assets/bfd8f4bc-07db-4540-9e63-992914cdd978)
 
 ## Arte conceptual de la app
 
