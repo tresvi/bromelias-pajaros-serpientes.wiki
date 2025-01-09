@@ -54,6 +54,13 @@ Es importante recalcar que el uso de estos sensores y tecnologías generan pulso
 ### 1° Versión del art game
 
 ![Snake_A_02](https://github.com/user-attachments/assets/bfd8f4bc-07db-4540-9e63-992914cdd978)
+Esta versión es un avance ya mas desarrollado, construido en base a lo investigado los prototipos anteriores (Noviembre 2024)
+
+### 2° Versión del art game
+
+![image](https://github.com/user-attachments/assets/d0c00b27-e951-464e-bbc7-cdc80555c67b)
+
+Avances con cambios en la jugabilidad y el estilo visual y animaciones del avatar de juego
 
 ## Arte conceptual de la app
 
