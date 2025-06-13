@@ -40,7 +40,7 @@ Es importante recalcar que el uso de estos sensores y tecnologías generan pulso
 
 ## Avances de programación
 
-### 1° prototipo de programación del art game[link](https://www.youtube.com/watch?v=wq6V5JzH_-E) 
+### 1° prototipo de programación del art game [link](https://www.youtube.com/watch?v=wq6V5JzH_-E) 
 
 
 ![PrimeraPrueba_A_00](https://github.com/user-attachments/assets/e97de274-167d-49a2-99d6-90fa01f3ae10)
