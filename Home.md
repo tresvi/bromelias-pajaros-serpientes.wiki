@@ -65,3 +65,47 @@ Avances con cambios en la jugabilidad y el estilo visual y animaciones del avata
 
 ![ConceptArt_A_Landscape_V01](https://github.com/user-attachments/assets/f967a91b-3117-4bf2-95bc-d31d6493f915)
 
+## Registro fotográfico del proceso de trabajo (en proceso de actualización)
+![IMG_20241105_114401_302](https://github.com/user-attachments/assets/771d5100-86cc-43d9-8d6f-7c37c22ab929)
+![IMG_20241105_121748_973_LL](https://github.com/user-attachments/assets/2a96dd6c-0346-4a97-bd77-89b1415a25b4)
+![IMG_20241105_125654_049](https://github.com/user-attachments/assets/ffdb75b5-4b5c-4446-b9bd-1272ee125bc3)
+![IMG_20241105_172335_211_LL](https://github.com/user-attachments/assets/d80bb390-3824-406e-8de3-c31b64e9ae9e)
+![IMG_20241106_160802_974_LL](https://github.com/user-attachments/assets/188f0d6d-c88c-4aa6-8fac-cc80873ada8d)
+![IMG_20241101_152702_308](https://github.com/user-attachments/assets/f8016b05-c731-47c0-aadf-32a5dca398cf)
+![IMG_20241101_153224_227](https://github.com/user-attachments/assets/875e7735-f586-4f1c-b4dd-1b36d944c841)
+![IMG_20241101_163756_180_LL](https://github.com/user-attachments/assets/b26ce48f-d739-4dd2-a687-5095277d10b9)
+![IMG_20241101_163912_827_LL](https://github.com/user-attachments/assets/356f5e8e-66c5-4d6c-9adf-d1a308a33661)
+![IMG_20241101_163917_974_LL](https://github.com/user-attachments/assets/336234b6-257b-42c3-964f-f2163fadd062)
+![IMG_20241105_114328_390](https://github.com/user-attachments/assets/93c03953-d844-42ba-bc9b-fec4f74d9913)
+
+## Créditos (en proceso de actualización)
+
+Con la colaboración de: 
+-Programa PRESENTE CONTINUO (de Fundacion Bunge y Born y Fundación Williams)
+-Guto Nóbrega, NANO/PPGAV/CLA/UFRJ
+-Malu Fragoso, NANO/PPGAV/UFRJ
+-Nora Frank, Protección Ñacaniná
+-Patricia Freire, NANO, UFJR
+-Luiza Tavares, NANO/EBA/UFRJ
+-Edward Shanken, UC Santa Cruz 
+-Rodrigo Foti, Sinfónica de Rio de Janeiro
+-Cila (Ana Cecilia MacDowell), UFRJ
+-Jackson Cardoso Leite, NANO/EBA/UFRJ
+-Leonardo Salles de Queiroz Cauper - NANO/EBA/UFRJ
+-Daniel da Cunha Moreira, NANO/EBA/UFRJ
+-Marlus Araujo, PPGMC/ECO/UFRJ 
+-Sofia Reis (Soso). NANO/EBA/UFRJ
+-Giovanna Bretas, NANO/EBA/UFRJ
+-Lucas Tavares 
+-Metaverse Gallery (Byron Mendes y equipo)
+-Lucia Video.Poesia, FADU
+-Marina Bordin, Sector de fauna de JBRJ.
+-Roberto Ramos, Asistente administrativo de JBRJ
+- Nina Ferraz, Guia de JBRJ
+-João Moreira, Prefeitura, Jardim de UFRJ
+-Beatriz Emiliano Araujo, Prefeitura, Jardim de UFRJ
+-Raul Palavecino, UBA/BANCO NACION
+-Anibal Hormeche,  UNLM
+
+
+
