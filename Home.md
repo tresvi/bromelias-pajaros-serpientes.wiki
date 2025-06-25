@@ -81,31 +81,31 @@ Avances con cambios en la jugabilidad y el estilo visual y animaciones del avata
 ## Créditos (en proceso de actualización)
 
 Con la colaboración de: 
-*Programa PRESENTE CONTINUO (de Fundacion Bunge y Born y Fundación Williams)
-*Guto Nóbrega, NANO/PPGAV/CLA/UFRJ
-*Malu Fragoso, NANO/PPGAV/UFRJ
-*Nora Frank, Protección Ñacaniná
--Patricia Freire, NANO, UFJR
--Luiza Tavares, NANO/EBA/UFRJ
--Edward Shanken, UC Santa Cruz 
--Rodrigo Foti, Sinfónica de Rio de Janeiro
--Cila (Ana Cecilia MacDowell), UFRJ
--Jackson Cardoso Leite, NANO/EBA/UFRJ
--Leonardo Salles de Queiroz Cauper - NANO/EBA/UFRJ
--Daniel da Cunha Moreira, NANO/EBA/UFRJ
--Marlus Araujo, PPGMC/ECO/UFRJ 
--Sofia Reis (Soso). NANO/EBA/UFRJ
--Giovanna Bretas, NANO/EBA/UFRJ
--Lucas Tavares 
--Metaverse Gallery (Byron Mendes y equipo)
--Lucia Video.Poesia, FADU
--Marina Bordin, Sector de fauna de JBRJ.
--Roberto Ramos, Asistente administrativo de JBRJ
+- Programa PRESENTE CONTINUO (de Fundacion Bunge y Born y Fundación Williams)
+- Guto Nóbrega, NANO/PPGAV/CLA/UFRJ
+- Malu Fragoso, NANO/PPGAV/UFRJ
+- Nora Frank, Protección Ñacaniná
+- Patricia Freire, NANO, UFJR
+- Luiza Tavares, NANO/EBA/UFRJ
+- Edward Shanken, UC Santa Cruz 
+- Rodrigo Foti, Sinfónica de Rio de Janeiro
+- Cila (Ana Cecilia MacDowell), UFRJ
+- Jackson Cardoso Leite, NANO/EBA/UFRJ
+- Leonardo Salles de Queiroz Cauper - NANO/EBA/UFRJ
+- Daniel da Cunha Moreira, NANO/EBA/UFRJ
+- Marlus Araujo, PPGMC/ECO/UFRJ 
+- Sofia Reis (Soso). NANO/EBA/UFRJ
+- Giovanna Bretas, NANO/EBA/UFRJ
+- Lucas Tavares 
+- Metaverse Gallery (Byron Mendes y equipo)
+- Lucia Video.Poesia, FADU
+- Marina Bordin, Sector de fauna de JBRJ.
+- Roberto Ramos, Asistente administrativo de JBRJ
 - Nina Ferraz, Guia de JBRJ
--João Moreira, Prefeitura, Jardim de UFRJ
--Beatriz Emiliano Araujo, Prefeitura, Jardim de UFRJ
--Raul Palavecino, UBA/BANCO NACION
--Anibal Hormeche,  UNLM
+- João Moreira, Prefeitura, Jardim de UFRJ
+- Beatriz Emiliano Araujo, Prefeitura, Jardim de UFRJ
+- Raul Palavecino, UBA/BANCO NACION
+- Anibal Hormeche,  UNLM
 
 
 
