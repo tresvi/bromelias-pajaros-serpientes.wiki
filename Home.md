@@ -81,10 +81,10 @@ Avances con cambios en la jugabilidad y el estilo visual y animaciones del avata
 ## Créditos (en proceso de actualización)
 
 Con la colaboración de: 
--Programa PRESENTE CONTINUO (de Fundacion Bunge y Born y Fundación Williams)
--Guto Nóbrega, NANO/PPGAV/CLA/UFRJ
--Malu Fragoso, NANO/PPGAV/UFRJ
--Nora Frank, Protección Ñacaniná
+*Programa PRESENTE CONTINUO (de Fundacion Bunge y Born y Fundación Williams)
+*Guto Nóbrega, NANO/PPGAV/CLA/UFRJ
+*Malu Fragoso, NANO/PPGAV/UFRJ
+*Nora Frank, Protección Ñacaniná
 -Patricia Freire, NANO, UFJR
 -Luiza Tavares, NANO/EBA/UFRJ
 -Edward Shanken, UC Santa Cruz 
