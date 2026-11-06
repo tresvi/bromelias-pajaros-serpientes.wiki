@@ -70,7 +70,7 @@ Avances con cambios en la jugabilidad y el estilo visual y animaciones del avata
 ### 3° Versión del art game
 <img width="1720" alt="image" src="https://github.com/user-attachments/assets/451f11c8-a940-424c-aa1b-c7acda8f44fe" />
 
-https://www.youtube.com/watch?v=wHAKrWYPgc4
+Registro de parte del gameplay: https://www.youtube.com/watch?v=wHAKrWYPgc4
 
 ## Arte conceptual de la app
 
