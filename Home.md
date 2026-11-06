@@ -68,9 +68,9 @@ Esta versión es un avance ya mas desarrollado, construido en base a lo investig
 Avances con cambios en la jugabilidad y el estilo visual y animaciones del avatar de juego
 
 ### 3° Versión del art game
+<img width="1720" height="1080" alt="image" src="https://github.com/user-attachments/assets/451f11c8-a940-424c-aa1b-c7acda8f44fe" />
 
 https://www.youtube.com/watch?v=wHAKrWYPgc4
-[text](url)https://www.youtube.com/watch?v=wHAKrWYPgc4
 
 ## Arte conceptual de la app
 
