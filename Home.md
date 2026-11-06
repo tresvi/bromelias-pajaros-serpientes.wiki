@@ -44,7 +44,7 @@ Es importante recalcar que el uso de estos sensores y tecnologías generan pulso
 
 <img width="1796" alt="InstallationWithEquipment@2x" src="https://github.com/user-attachments/assets/c6df7481-ad10-4177-8d1d-744f104b683c">
 
-## Avances de programación
+## Registro sobre el desarrollo de programación y realización de gráficos
 
 ### 1° prototipo de programación del art game [link](https://www.youtube.com/watch?v=wq6V5JzH_-E) 
 
@@ -66,6 +66,11 @@ Esta versión es un avance ya mas desarrollado, construido en base a lo investig
 
 ![image](https://github.com/user-attachments/assets/d0c00b27-e951-464e-bbc7-cdc80555c67b)
 Avances con cambios en la jugabilidad y el estilo visual y animaciones del avatar de juego
+
+### 3° Versión del art game
+
+https://www.youtube.com/watch?v=wHAKrWYPgc4
+[text](url)https://www.youtube.com/watch?v=wHAKrWYPgc4
 
 ## Arte conceptual de la app
 
