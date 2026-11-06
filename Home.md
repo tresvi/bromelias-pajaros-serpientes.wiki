@@ -27,7 +27,7 @@ Es importante recalcar que el uso de estos sensores y tecnologías generan pulso
 ### Conexión entre software y hardware
 
 
-<img width="3880" height="2192" alt="Instalacion_2026_A_Montaje_00" src="https://github.com/user-attachments/assets/cb884ffa-7b86-4ade-93fb-6d684a91ec79" />
+<img width="1920" height="1080" alt="Instalacion_2026_A_Montaje_00" src="https://github.com/user-attachments/assets/cb884ffa-7b86-4ade-93fb-6d684a91ec79" />
 
 
 
