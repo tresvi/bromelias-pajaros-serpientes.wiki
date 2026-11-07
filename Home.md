@@ -35,7 +35,9 @@ La intención es generar, a través del juego, un espacio nuevo que permita cono
 
 ![image](https://github.com/user-attachments/assets/7d6d258a-6ab8-45a1-93b4-1a61cbb4e883)
 
+## Arte conceptual de la app
 
+![ConceptArt_A_Landscape_V01](https://github.com/user-attachments/assets/f967a91b-3117-4bf2-95bc-d31d6493f915)
 
 ## Descripción técnica 
 
@@ -56,6 +58,15 @@ Es importante recalcar que el uso de estos sensores y tecnologías generan pulso
 Mouse intervenido: dispositivo de interacción adaptado mediante la incorporación de un guante revestido con corteza de palmera pindó (_Syagrus romanzoffiana_). Esta intervención busca transformar un periférico tecnológico de uso cotidiano en una interfaz de contacto con materiales y texturas del entorno natural. Al cubrir parcialmente la superficie del dispositivo con un material orgánico, se altera su materialidad habitual y se introduce una mediación sensible entre el cuerpo, la tecnología y el ambiente. El mouse deja de ser únicamente un instrumento de control para convertirse en un objeto híbrido que tensiona las fronteras entre lo natural y lo artificial, lo orgánico y lo electrónico. De este modo, el gesto de interactuar con el videojuego incorpora una dimensión táctil que invita a reconsiderar nuestra relación con los dispositivos tecnológicos y los ecosistemas de los que formamos parte.
 <img width="856" height="658" alt="image" src="https://github.com/user-attachments/assets/5e92da66-dc15-4b5d-8a8a-922f1193f8a9" />
 
+## Vista en perspectiva de avances de diseño de instalación y componentes
+
+
+<img width="1796" alt="InstallationWithEquipment@2x" src="https://github.com/user-attachments/assets/c6df7481-ad10-4177-8d1d-744f104b683c">
+
+<img width="843" height="961" alt="image" src="https://github.com/user-attachments/assets/d787d54f-4fbd-4933-a96f-667dfc3a4d7f" />
+
+Boceto para instalación
+
 
 ### Conexión entre software y hardware
 
@@ -63,18 +74,11 @@ Mouse intervenido: dispositivo de interacción adaptado mediante la incorporaci�
 <img width="1920" alt="Instalacion_2026_A_Montaje_00" src="https://github.com/user-attachments/assets/6aa224f1-1492-4ec0-905c-4b5ece128389" />
 
 
-## Vista en perspectiva de avances de diseño de instalación y componentes
 
-
-
-<img width="1796" alt="InstallationWithEquipment@2x" src="https://github.com/user-attachments/assets/c6df7481-ad10-4177-8d1d-744f104b683c">
-
-<img width="417" height="468" alt="image" src="https://github.com/user-attachments/assets/5ce93d8b-28b3-43a3-8fb0-eebc432bf47f" />
-
-Boceto para instalación
 
 
 ## Registro sobre el desarrollo de programación y realización de gráficos
+
 
 ### 1° prototipo de programación del art game [link](https://www.youtube.com/watch?v=wq6V5JzH_-E) 
 
@@ -102,9 +106,7 @@ Avances con cambios en la jugabilidad y el estilo visual y animaciones del avata
 
 Registro de parte del gameplay: https://www.youtube.com/watch?v=wHAKrWYPgc4
 
-## Arte conceptual de la app
 
-![ConceptArt_A_Landscape_V01](https://github.com/user-attachments/assets/f967a91b-3117-4bf2-95bc-d31d6493f915)
 
 ## Registro fotográfico del proceso de trabajo (en proceso de actualización)
 ![IMG_20241105_114401_302](https://github.com/user-attachments/assets/771d5100-86cc-43d9-8d6f-7c37c22ab929)
