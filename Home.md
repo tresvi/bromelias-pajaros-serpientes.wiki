@@ -49,6 +49,12 @@ La elección de las variables de luz y humedad responde a que sus fluctuaciones 
 
 Es importante recalcar que el uso de estos sensores y tecnologías generan pulsos eléctricos muy discretos que no se consideran intrusivos para el bienestar de las plantas en el caso de utilizar plantas orgánicas en la instalación.
 
+##Uso de periféricos especiales
+
+Mouse intervenido: dispositivo de interacción adaptado mediante la incorporación de un guante revestido con corteza de palmera pindó (_Syagrus romanzoffiana_). Esta intervención busca transformar un periférico tecnológico de uso cotidiano en una interfaz de contacto con materiales y texturas del entorno natural. Al cubrir parcialmente la superficie del dispositivo con un material orgánico, se altera su materialidad habitual y se introduce una mediación sensible entre el cuerpo, la tecnología y el ambiente. El mouse deja de ser únicamente un instrumento de control para convertirse en un objeto híbrido que tensiona las fronteras entre lo natural y lo artificial, lo orgánico y lo electrónico. De este modo, el gesto de interactuar con el videojuego incorpora una dimensión táctil que invita a reconsiderar nuestra relación con los dispositivos tecnológicos y los ecosistemas de los que formamos parte.
+<img width="856" height="658" alt="image" src="https://github.com/user-attachments/assets/5e92da66-dc15-4b5d-8a8a-922f1193f8a9" />
+
+
 ### Conexión entre software y hardware
 
 
@@ -60,6 +66,11 @@ Es importante recalcar que el uso de estos sensores y tecnologías generan pulso
 
 
 <img width="1796" alt="InstallationWithEquipment@2x" src="https://github.com/user-attachments/assets/c6df7481-ad10-4177-8d1d-744f104b683c">
+
+<img width="417" height="468" alt="image" src="https://github.com/user-attachments/assets/5ce93d8b-28b3-43a3-8fb0-eebc432bf47f" />
+
+Boceto para instalación
+
 
 ## Registro sobre el desarrollo de programación y realización de gráficos
 
