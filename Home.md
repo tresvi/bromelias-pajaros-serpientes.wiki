@@ -113,6 +113,18 @@ Avances con cambios en la jugabilidad y el estilo visual y animaciones del avata
 
 Registro de parte del gameplay: https://www.youtube.com/watch?v=wHAKrWYPgc4
 
+Registro de gameplay https://youtu.be/REWg-4WDFAU
+
+<iframe
+width="1280"
+height="720"
+src="hhttps://www.youtube.com/watch?v=REWg-4WDFAU"
+title="Project demo"
+frameborder="0"
+allowfullscreen>
+</iframe>
+
+Coordenadas de registro de Triple Frontera, unión de ríos Iguazú y Paraná:  25°35′35″S , 54°35′38″O +. registro local de humadad y luz en Ciudad de Buenos Aires.
 
 
 ## Registro fotográfico del proceso de trabajo (en proceso de actualización)
