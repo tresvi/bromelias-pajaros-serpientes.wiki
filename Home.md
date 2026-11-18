@@ -1,6 +1,7 @@
 
 # Bromelias, pájaros y serpientes 
 
+
 _**Bromelias, pájaros y serpientes**_  de Laura Palavecino es una instalación interactiva sobre la biodiversidad del Bosque Atlántico y el Delta e islas del río Paraná, que combina bioarte, ecologías artificiales, sensado ambiental y videojuegos experimentales, desarrollada entre 2024 y 2026 entre Buenos Aires y Rio de Janeiro. A partir de la hipótesis de Gaia y las nociones de holobionte y superorganismo, articula plantas, sensores Arduino y datos ambientales geolocalizados para generar un ecosistema virtual que se transforma en tiempo real. Inspirado en el clásico videojuego Snake, propone dos jugabilidades entrelazadas en las que una serpiente basada en la yarará (_Bothrops alternatus_) crece en relación con otros organismos y transforma a su paso el paisaje: germinan plantas, se abren flores y se apagan incendios. En lugar de competir o acumular puntos, el juego propone crecer con otros y hacer crecer, imaginando nuevas formas de interdependencia entre organismos, tecnologías y territorios a través de dos jugabilidades: el control por parte de las personas del avatar-serpiente y la modificación en tiempo real del resto del entorno por parte del monitore de registros ambientales.
 
 
@@ -109,22 +110,23 @@ Esta versión es un avance ya mas desarrollado, construido en base a lo investig
 Avances con cambios en la jugabilidad y el estilo visual y animaciones del avatar de juego
 
 ### 3° Versión del art game
+
+
 <img width="1720" alt="image" src="https://github.com/user-attachments/assets/451f11c8-a940-424c-aa1b-c7acda8f44fe" />
 
-Registro de parte del gameplay: https://www.youtube.com/watch?v=wHAKrWYPgc4
+Detalle de gameplay (Introducción)
 
-Registro de gameplay https://youtu.be/REWg-4WDFAU
 
-<iframe
-width="1280"
-height="720"
-src="hhttps://www.youtube.com/watch?v=REWg-4WDFAU"
-title="Project demo"
-frameborder="0"
-allowfullscreen>
-</iframe>
+<img width="800" height="447" alt="00_Bromelia_Nov2026_smaller2" src="https://github.com/user-attachments/assets/3cccb977-6496-466e-9709-6e82408d177c" />
 
-Coordenadas de registro de Triple Frontera, unión de ríos Iguazú y Paraná:  25°35′35″S , 54°35′38″O +. registro local de humadad y luz en Ciudad de Buenos Aires.
+Detalle de gameplay (Inicios del Bosque-humedal). (Gif)
+
+### Video registro de gameplay 1  https://www.youtube.com/watch?v=wHAKrWYPgc4
+
+### Video registro de gameplay 2 https://youtu.be/REWg-4WDFAU
+
+
+[Registros cambios de entorno según coordenadas de registro de Triple Frontera, unión de ríos Iguazú y Paraná:  25°35′35″S , 54°35′38″O +. registro local de humadad y luz en Ciudad de Buenos Aires.]
 
 
 ## Registro fotográfico del proceso de trabajo (en proceso de actualización)
