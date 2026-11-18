@@ -116,6 +116,9 @@ Avances con cambios en la jugabilidad y el estilo visual y animaciones del avata
 
 Detalle de gameplay (Introducción)
 
+<img width="800" height="446" alt="01_Bromelia_Nov2026_Intro_smaller2" src="https://github.com/user-attachments/assets/3d75130f-8417-4277-bcd1-1488b53ed5b3" />
+
+Detalle de gameplay (El sueño de la bromelia). (Gif)
 
 <img width="800" height="447" alt="00_Bromelia_Nov2026_smaller2" src="https://github.com/user-attachments/assets/3cccb977-6496-466e-9709-6e82408d177c" />
 
